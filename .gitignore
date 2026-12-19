@@ -1,0 +1,40 @@
+# Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset
+data/
+
+# Dokumen dan presentasi
+*.pdf
+*.pptx
+*.xlsx
+
+# File jaringan dan matriks
+*.abc
+*.mci
+*.tab
+*.mtx
+*.npz
+
+# Hasil selain visualisasi terpilih
+results/*
+
+# Izinkan folder visualisasi terpilih
+!results/reports/
+results/reports/*
+!results/reports/community_size_distribution.png
+
+!results/visualization/
+results/visualization/*
+!results/visualization/C1_adjacency_heatmap.png
+!results/visualization/mcl_communities.png
+
+# macOS
+.DS_Store
+
+# Local documents and miscellaneous images
+*.tex
+image.png
